@@ -1,0 +1,77 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: system-ui;
+}
+body{
+    background-color: #333;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+.container{
+    width: 80vw;
+    background-color: #222;
+    width: 80vw;
+    margin: 20px auto;
+    border-radius: 10px;
+    display: grid;
+    grid-template-columns: 5fr 3fr;
+    gap: 40px;
+    padding: 30px;
+}
+.container .image {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+.container .image .show-img img,canvas {
+    max-width: 40vw;
+    max-height: 60vh;
+}
+.container .image .upload input{
+    display: none;
+}
+.container .image .upload label{
+    color: white;
+    padding: 8px 15px;
+    border: 2px dashed white;
+    cursor: pointer;
+}
+.container .filters ul {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    list-style: none;
+}
+.container .filters ul li {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    direction: rtl;
+}
+.container .filters ul li:last-child{
+    flex-direction: row;
+    justify-content: space-around;
+    gap: 0;
+}
+.container .filters ul li:last-child span,
+.container .filters ul li:last-child a{
+    background-color: green;
+    padding: 6px 12px;
+    cursor: pointer;
+}
+
+@media(max-width:767px){
+    .container{
+        grid-template-columns: 1fr;
+    }
+    .container .image .show-img img,canvas{
+        max-width: 60vw;
+    }
+}
